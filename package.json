@@ -68,5 +68,11 @@
     "last 2 versions",
     "not dead",
     "not ie 11"
-  ]
+  ],
+  "allowScripts": {
+    "esbuild": true,
+    "fsevents": true,
+    "core-js": false,
+    "yorkie": false
+  }
 }
